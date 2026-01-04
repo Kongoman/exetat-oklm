@@ -5,4 +5,21 @@
 {% endblock %}
 
 {% block content %}
+    <div class="p-5 bg-[#FFFFFF] flex items-center justify-between shadow">
+        <a href="{% url 'home' %}" class="font-bold text-[#1C76CC] text-2xl ">
+            <i class="fas fa-book"></i>
+            exetat
+        </a>
+        <div class="flex items-center justify-between">
+            <ul class="flex items-center justify-between text-black gap-2.5">
+                <li><a href="{% url 'home' %}">home</a></li>
+                <li><a href="">about</a></li>
+                <li><a href="{% url 'cours' %}">cours</a></li>
+                <li><a href="">pages</a></li>
+            </ul>
+        </div>
+        <div class="flex items-center justify-between gap-2.5">
+            <a href="{% url 'connexion' %}" class="btn bg-[#115FE7] text-white btn-lg rounded-3xl">connexion</a>
+        </div>
+    </div>
 {% endblock %}

@@ -1,0 +1,149 @@
+{% extends "pages/base.html" %}
+{% load static %}
+{% block title %}
+    <title>cours</title>
+{% endblock %}
+
+{% block content %}
+    <div class="p-5 bg-[#FFFFFF] flex items-center justify-between shadow">
+        <a href="{% url 'home' %}" class="font-bold text-[#1C76CC] text-2xl ">
+            <i class="fas fa-book"></i>
+            exetat
+        </a>
+        <div class="flex items-center justify-between">
+            <ul class="flex items-center justify-between text-black gap-2.5">
+                <li><a href="{% url 'home' %}">home</a></li>
+                <li><a href="">about</a></li>
+                <li><a href="{% url 'cours' %}">cours</a></li>
+                <li><a href="">pages</a></li>
+            </ul>
+        </div>
+        <div class="flex items-center justify-between gap-2.5">
+            <a href="{% url 'connexion' %}" class="btn bg-[#115FE7] text-white btn-lg rounded-3xl">connexion</a>
+        </div>
+    </div>
+
+    <div class="h-70 bg-[#0F4EAD] flex items-center justify-center flex-col" >
+        <h1 class="font-bold text-[40px] text-white">cours</h1>
+        <h2 class="font-bold text-2xl text-white">home > categories > cours</h2>
+    </div>
+
+    <div class="flex h-37.5 items-center justify-center gap-2.5 w-[80%] my-0 mx-auto">
+        <h1 class="font-bold text-2xl">All Courses</h1>
+        <button class="btn bg-[#0F4EAD] text-white  rounded-[20px]">All</button>
+        <button class="btn bg-transparent text-black  rounded-[20px] flex items-center justify-center">Mathematique</button>
+        <button class="btn bg-transparent text-black  rounded-[20px] flex items-center justify-center">Histoire</button>
+        <button class="btn bg-transparent text-black  rounded-[20px] flex items-center justify-center">Francais</button>
+        <button class="btn bg-transparent text-black  rounded-[20px] flex items-center justify-center">...</button>
+
+        <div class="ml-10 ">
+            <button class="btn bg-transparent text-black  rounded-[20px] flex items-center justify-center">default <i class="fas fa-chevron-down"></i></button>
+        </div>
+    </div>
+
+
+    <div class="grid grid-cols-3 grid-rows-3 items-center justify-between w-[60%] mx-auto my-0 gap-y-6 gap-x-4">
+
+        <div class="h-100 shadow w-90 rounded-[20px] overflow-hidden ">
+
+            <div class=" col-start-1 col-end-2 row-start-1 row-end-2 h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
+
+            </div>
+            <div class="h-35 w-full">
+                kongo kode
+            </div>
+        </div>
+
+        <div class="col-start-2 col-end-3  row-start-1 row-end-2 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
+            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
+
+            </div>
+            <div class="h-35 w-full">
+                kongo kode
+            </div>
+        </div>
+
+        <div class="col-start-3 col-end-4 row-start-1 row-end-2 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
+            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
+
+            </div>
+            <div class="h-35 w-full">
+                kongo kode
+            </div>
+        </div>
+
+        <div class="col-start-1 col-end-2 row-start-2 row-end-3 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
+            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
+
+            </div>
+            <div class="h-35 w-full">
+                kongo kode
+            </div>
+        </div>
+
+        <div class="col-start-2 col-end-3 row-start-2 row-end-3 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
+            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
+
+            </div>
+            <div class="h-35 w-full">
+                kongo kode
+            </div>
+        </div>
+
+        <div class="col-start-3 col-end-4 row-start-2 row-end-3 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
+            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
+
+            </div>
+            <div class="h-35 w-full">
+                kongo kode
+            </div>
+        </div>
+
+        <div class="col-start-1 col-end-2 row-start-3 row-end-4 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
+            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
+
+            </div>
+            <div class="h-35 w-full">
+                kongo kode
+            </div>
+        </div>
+
+        <div class="col-start-2 col-end-3 row-start-3 row-end-4 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
+            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
+
+            </div>
+            <div class="h-35 w-full">
+                kongo kode
+            </div>
+        </div>
+
+        <div class="col-start-3 col-end-4 row-start-3 row-end-4 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
+            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
+
+            </div>
+            <div class="h-35 w-full">
+                kongo kode
+            </div>
+        </div>
+    </div>
+
+    <div class="flex justify-center items-center h-60">
+        <button class="btn bg-[#0F4EAD] text-white btn-xl rounded-[30px]"> more courses</button>
+    </div>
+
+    <div class="h-25 flex justify-between items-center bg-blue-600 pl-4">
+
+        <a href="" class="text-2xl font-bold text-white ">
+            <i class="fas fa-book"></i>
+            exetat
+        </a>
+
+        <h1 class="text-2xl font-bold text-white "> <i class="fas fa-copyright"></i> copyright <a href="" class="hover:underline">kongokode</a></h1>
+
+        <div class="flex items-center justify-between">
+
+
+        </div>
+
+    </div>
+{% endblock %}
