@@ -1,0 +1,51 @@
+{% load static %}
+<header class="bg-white shadow">
+  <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="{% url 'home' %}" class="flex items-center gap-2 text-2xl font-bold text-[#3B9CF6]">
+      <i class="fas fa-book"></i>
+      <span>exetat<span class="text-[#FAC24C]">-oklm</span></span>
+    </a>
+
+    <button id="nav-toggle" class="md:hidden btn btn-ghost">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+
+    <nav id="nav-menu" class="hidden md:flex md:items-center md:gap-6">
+      <ul class="flex flex-col md:flex-row md:items-center gap-3 md:gap-6">
+        <li><a href="{% url 'home' %}">home</a></li>
+        <li><a href="#">about</a></li>
+        <li><a href="{% url 'cours' %}" class="cours-link">cours</a></li>
+        <li><a href="#">pages</a></li>
+      </ul>
+    </nav>
+
+    <div id="nav-actions" class="hidden md:flex md:items-center md:gap-3">
+      {% if user.is_authenticated %}
+        <a href="{% url 'dashboard' %}" class="btn bg-green-500 text-white">Mon compte</a>
+        <a href="{% url 'logout' %}" class="btn bg-red-500 text-white">Déconnexion</a>
+      {% else %}
+        <a href="{% url 'connexion' %}" class="btn bg-[#115FE7] text-white">Connexion</a>
+      {% endif %}
+    </div>
+
+    <!-- Mobile menu: will be shown when toggled -->
+    <div id="mobile-menu" class="md:hidden hidden mt-2 w-full">
+      <div class="flex flex-col gap-3">
+        <a href="{% url 'home' %}" class="block">home</a>
+        <a href="#" class="block">about</a>
+        <a href="{% url 'cours' %}" class="block">cours</a>
+        <a href="#" class="block">pages</a>
+        <div class="mt-2">
+          {% if user.is_authenticated %}
+            <a href="{% url 'dashboard' %}" class="btn w-full bg-green-500 text-white mb-2">Mon compte</a>
+            <a href="{% url 'logout' %}" class="btn w-full bg-red-500 text-white">Déconnexion</a>
+          {% else %}
+            <a href="{% url 'connexion' %}" class="btn w-full bg-[#115FE7] text-white">Connexion</a>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

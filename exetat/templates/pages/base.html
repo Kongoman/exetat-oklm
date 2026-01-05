@@ -16,11 +16,9 @@
     {% endblock %}
 </head>
 <body >
-        
-        {% block content %}
-        
-        {% endblock%}
-    </div>
-        
+    {% include 'partials/navbar.html' %}
+    {% block content %}
+
+    {% endblock %}
 </body>
 </html>

@@ -5,44 +5,35 @@
 {% endblock %}
 
 {% block content %}
-    <div class="p-5 bg-[#FFFFFF] flex items-center justify-between shadow">
-        <a href="{% url 'home' %}" class="font-bold text-[#3B9CF6] text-3xl ">
-            <i class="fas fa-book"></i>
-            exetat<span class="text-[#FAC24C]">-oklm</span>
-        </a>
-        <div class="flex items-center justify-between">
-            <ul class="flex items-center justify-between text-black gap-2.5">
-                <li><a href="{% url 'home' %}">home</a></li>
-                <li><a href="">about</a></li>
-                <li><a href="{% url 'cours' %}">cours</a></li>
-                <li><a href="">pages</a></li>
-            </ul>
-        </div>
-        <div class="flex items-center justify-between gap-2.5">
-            <a href="{% url 'inscription' %}" class="btn bg-[#115FE7] text-white btn-lg rounded-3xl">inscription</a>
-        </div>
-    </div>
-    <div class="h-210 w-full flex items-center justify-center gap-2.5">
-       
+    <!-- navbar provided by base.html -->
+        <div class="h-210 w-full flex items-center justify-center gap-2.5">
 
-        <form action="" class="flex items-center justify-center flex-col w-120 h-140 p-10 rounded-[5px] border-2 border-gray-200 gap-2.5">
+                <form method="POST" action="" class="flex items-center justify-center flex-col w-120 h-140 p-10 rounded-[5px] border-2 border-gray-200 gap-2.5">
             <h1 class="text-2xl">Connexion</h1>
-            {% csrf_token %}
-            <label for="nom" class="w-full text-left ">nom</label>
-            <input type="text" name="text" id="nom" class="w-full h-10 outline-none border-2 border-gray-300 rounded-[5px] pl-2.5" placeholder="Entrer votre nom">
+                        {% csrf_token %}
 
-            <label for="email" class="w-full text-left ">email</label>
-            <input type="email" name="email" id="email" class="w-full h-10 outline-none border-2 border-gray-300 rounded-[5px] pl-2.5">
+                        {% if messages %}
+                            <div class="w-full">
+                                {% for message in messages %}
+                                    <div class="alert {% if message.tags %}alert-{{ message.tags }}{% endif %}">
+                                        {{ message }}
+                                    </div>
+                                {% endfor %}
+                            </div>
+                        {% endif %}
 
-            <label for="password" class="w-full text-left ">password</label>
-            <input type="password" name="password" id="password" class="w-full h-10 outline-none border-2 border-gray-300 rounded-[5px] pl-2.5">
+                        <label for="username" class="w-full text-left ">Nom d'utilisateur</label>
+                        <input type="text" name="username" id="username" class="w-full h-10 outline-none border-2 border-gray-300 rounded-[5px] pl-2.5" placeholder="Entrer votre nom d'utilisateur">
 
-            <div class="w-full flex items-center gap-2.5 h-8" >
-                <input type="checkbox" name="chaeckbox" id="checked">
-                <label for="checked" class="w-full text-left ">rester connecter</label>
-            </div>
+                        <label for="password" class="w-full text-left ">Mot de passe</label>
+                        <input type="password" name="password" id="password" class="w-full h-10 outline-none border-2 border-gray-300 rounded-[5px] pl-2.5" placeholder="Entrer votre mot de passe">
 
-            <button class="w-full bg-blue-500 text-white rounded-[5px] h-10">connexion</button>
+                        <div class="w-full flex items-center gap-2.5 h-8" >
+                                <input type="checkbox" name="remember" id="remember">
+                                <label for="remember" class="w-full text-left ">Rester connecté</label>
+                        </div>
+
+                        <button type="submit" class="w-full bg-blue-500 text-white rounded-[5px] h-10">Connexion</button>
         </form>
         <div class="h-140 w-100 bg-center bg-cover rounded-[5px] relative" style="background-image: url({% static 'images/bg.jpg' %})">
             <a href="{% url 'home' %}" class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">

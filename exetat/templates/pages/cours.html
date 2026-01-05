@@ -8,275 +8,53 @@
 <style>
 
 </style>
-    <div class="p-5 bg-[#FFFFFF] flex items-center justify-between shadow">
-        <a href="{% url 'home' %}" class="font-bold text-[#3B9CF6] text-3xl ">
-            <i class="fas fa-book"></i>
-            exetat<span class="text-[#FAC24C]">-oklm</span>
-        </a>
-        <div class="flex items-center justify-between">
-            <ul class="flex items-center justify-between text-black gap-2.5">
-                <li><a href="{% url 'home' %}">home</a></li>
-                <li><a href="">about</a></li>
-                <li><a href="{% url 'cours' %}" class="cours-link">cours</a></li>
-                <li><a href="">pages</a></li>
-            </ul>
+    <!-- navbar provided by base.html -->
+
+    <div class="py-12 bg-[#0F4EAD] flex items-center justify-center flex-col text-center">
+        <h1 class="font-bold text-3xl md:text-5xl text-white">Cours</h1>
+        <h2 class="font-bold text-base md:text-2xl text-white mt-2"><a href="{% url 'home' %}">home</a> &gt; <a href="{% url 'cours' %}">cours</a> &gt; <a href="">science</a></h2>
+    </div>
+
+    <div class="flex flex-wrap items-center justify-between gap-3 w-full max-w-5xl mx-auto my-6 px-4">
+        <h1 class="font-bold text-xl md:text-2xl w-full md:w-auto">All Courses</h1>
+        <div class="flex flex-wrap gap-2">
+          <button class="btn bg-[#0F4EAD] text-white rounded-[20px]">All</button>
+          <button class="btn btn-ghost rounded-[20px]">Mathématique</button>
+          <button class="btn btn-ghost rounded-[20px]">Histoire</button>
+          <button class="btn btn-ghost rounded-[20px]">Français</button>
+          <button class="btn btn-ghost rounded-[20px]">...</button>
         </div>
-        <div class="flex items-center justify-between gap-2.5">
-            <a href="{% url 'connexion' %}" class="btn bg-[#115FE7] text-white btn-lg rounded-3xl">connexion</a>
+        <div class="ml-auto hidden md:block">
+            <button class="btn btn-ghost rounded-[20px]">default <i class="fas fa-chevron-down"></i></button>
         </div>
     </div>
 
-    <div class="h-70 bg-[#0F4EAD] flex items-center justify-center flex-col" >
-        <h1 class="font-bold text-[40px] text-white">cours</h1>
-        <h2 class="font-bold text-2xl text-white"><a href="{% url 'home' %}">home</a> > <a href="{% url 'cours' %}">cours</a> > <a href="">science</a></h2>
-    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full max-w-6xl mx-auto px-4 my-6">
 
-    <div class="flex h-37.5 items-center justify-center gap-2.5 w-[80%] my-0 mx-auto">
-        <h1 class="font-bold text-2xl">All Courses</h1>
-        <button class="btn bg-[#0F4EAD] text-white  rounded-[20px]">All</button>
-        <button class="btn bg-transparent text-black  rounded-[20px] flex items-center justify-center">Mathematique</button>
-        <button class="btn bg-transparent text-black  rounded-[20px] flex items-center justify-center">Histoire</button>
-        <button class="btn bg-transparent text-black  rounded-[20px] flex items-center justify-center">Francais</button>
-        <button class="btn bg-transparent text-black  rounded-[20px] flex items-center justify-center">...</button>
-
-        <div class="ml-10 ">
-            <button class="btn bg-transparent text-black  rounded-[20px] flex items-center justify-center">default <i class="fas fa-chevron-down"></i></button>
-        </div>
-    </div>
-
-
-    <div class="grid grid-cols-3 grid-rows-3 items-center justify-between w-[60%] mx-auto my-0 gap-y-6 gap-x-4">
-
-        <div class="col-start-1 col-end-2 row-start-1 row-end-2  h-100 shadow-sm w-90 rounded-[20px] overflow-hidden ">
-
-            <div class=" h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
-                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
-            </div>
-
-            <div class="h-50 w-full p-2.5 ">
-                <div class="flex items-center gap-2.5">
-                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
-                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
+        {% for i in "123456" %}
+        <div class="bg-white rounded-lg shadow overflow-hidden">
+            <div class="h-48 bg-center bg-cover" style="background-image: url({% static 'images/bg.jpg' %})"></div>
+            <div class="p-4">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h3 class="text-gray-700 font-bold">histoire .</h3>
+                        <span class="text-gray-400 text-sm">30/12/2026</span>
+                    </div>
+                    <span class="badge badge-primary">hp</span>
                 </div>
-                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
-                <div class="flex items-center gap-2.5">
-                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
-                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
+                <h4 class="font-semibold text-gray-600 mt-3">chap 1 : les sources de l'histoire ( ou les materiaux historiques )</h4>
+                <div class="flex items-center gap-3 mt-3">
+                    <i class="fas fa-play-circle text-gray-600"></i>
+                    <p class="text-gray-500 text-sm">5 h 20 m</p>
                 </div>
-
-                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
-                    <p>
-                        <i class="fas fa-star text-yellow-300"></i>
-                        5.0
-                    </p>
-                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
-                </div>
-            </div>
-            
-        </div>
-
-        <div class="col-start-2 col-end-3  row-start-1 row-end-2 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
-                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
-            </div>
-            <div class="h-50 w-full p-2.5 ">
-                <div class="flex items-center gap-2.5">
-                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
-                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
-                </div>
-                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
-                <div class="flex items-center gap-2.5">
-                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
-                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
-                </div>
-
-                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
-                    <p>
-                        <i class="fas fa-star text-yellow-300"></i>
-                        5.0
-                    </p>
-                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
+                <div class="mt-4 flex items-center justify-between">
+                    <p class="text-yellow-400"><i class="fas fa-star"></i> 5.0</p>
+                    <a href="" class="text-blue-500 hover:underline">commencer</a>
                 </div>
             </div>
         </div>
+        {% endfor %}
 
-        <div class="col-start-3 col-end-4 row-start-1 row-end-2 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
-                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
-            </div>
-            <div class="h-50 w-full p-2.5 ">
-                <div class="flex items-center gap-2.5">
-                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
-                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
-                </div>
-                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
-                <div class="flex items-center gap-2.5">
-                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
-                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
-                </div>
-
-                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
-                    <p>
-                        <i class="fas fa-star text-yellow-300"></i>
-                        5.0
-                    </p>
-                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-start-1 col-end-2 row-start-2 row-end-3 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
-                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
-            </div>
-            <div class="h-50 w-full p-2.5 ">
-                <div class="flex items-center gap-2.5">
-                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
-                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
-                </div>
-                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
-                <div class="flex items-center gap-2.5">
-                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
-                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
-                </div>
-
-                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
-                    <p>
-                        <i class="fas fa-star text-yellow-300"></i>
-                        5.0
-                    </p>
-                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-start-2 col-end-3 row-start-2 row-end-3 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
-                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
-            </div>
-            <div class="h-50 w-full p-2.5 ">
-                <div class="flex items-center gap-2.5">
-                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
-                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
-                </div>
-                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
-                <div class="flex items-center gap-2.5">
-                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
-                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
-                </div>
-
-                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
-                    <p>
-                        <i class="fas fa-star text-yellow-300"></i>
-                        5.0
-                    </p>
-                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-start-3 col-end-4 row-start-2 row-end-3 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
-                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
-            </div>
-            <div class="h-50 w-full p-2.5 ">
-                <div class="flex items-center gap-2.5">
-                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
-                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
-                </div>
-                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
-                <div class="flex items-center gap-2.5">
-                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
-                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
-                </div>
-
-                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
-                    <p>
-                        <i class="fas fa-star text-yellow-300"></i>
-                        5.0
-                    </p>
-                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-start-1 col-end-2 row-start-3 row-end-4 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
-                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
-
-            </div>
-            <div class="h-50 w-full p-2.5 ">
-                <div class="flex items-center gap-2.5">
-                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
-                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
-                </div>
-                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
-                <div class="flex items-center gap-2.5">
-                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
-                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
-                </div>
-
-                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
-                    <p>
-                        <i class="fas fa-star text-yellow-300"></i>
-                        5.0
-                    </p>
-                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-start-2 col-end-3 row-start-3 row-end-4 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
-                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
-
-            </div>
-            <div class="h-50 w-full p-2.5 ">
-                <div class="flex items-center gap-2.5">
-                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
-                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
-                </div>
-                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
-                <div class="flex items-center gap-2.5">
-                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
-                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
-                </div>
-
-                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
-                    <p>
-                        <i class="fas fa-star text-yellow-300"></i>
-                        5.0
-                    </p>
-                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-start-3 col-end-4 row-start-3 row-end-4 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
-                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
-
-            </div>
-            <div class="h-50 w-full p-2.5 ">
-                <div class="flex items-center gap-2.5">
-                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
-                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
-                </div>
-                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
-                <div class="flex items-center gap-2.5">
-                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
-                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
-                </div>
-
-                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
-                    <p>
-                        <i class="fas fa-star text-yellow-300"></i>
-                        5.0
-                    </p>
-                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
-                </div>
-            </div>
-        </div>
     </div>
 
     <div class="flex justify-center items-center h-60">

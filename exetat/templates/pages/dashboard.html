@@ -1,0 +1,61 @@
+{% extends "pages/base.html" %}
+{% load static %}
+{% block title %}
+    <title>Tableau de bord</title>
+{% endblock %}
+
+{% block content %}
+<div class="min-h-screen bg-base-200 p-8">
+  <div class="container mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <aside class="card bg-base-100 p-4 shadow">
+        <h3 class="font-semibold">Bonjour, {{ request.user.first_name|default:request.user.username }}</h3>
+        <p class="text-sm text-base-content/70">Gérez votre compte et vos cours depuis le tableau de bord.</p>
+        <div class="mt-4 space-y-2">
+          <a href="{% url 'profile_edit' %}" class="btn btn-ghost w-full text-left">Modifier le profil</a>
+          <a href="#" class="btn btn-ghost w-full text-left">Mes cours (à venir)</a>
+          <a href="#" class="btn btn-ghost w-full text-left">Mes progrès (à venir)</a>
+          <a href="{% url 'logout' %}" class="btn btn-outline w-full text-left">Se déconnecter</a>
+        </div>
+      </aside>
+
+      <main class="lg:col-span-2">
+        <div class="card bg-base-100 p-6 shadow">
+          <h2 class="text-xl font-semibold mb-2">Informations du profil</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <p class="text-sm text-base-content/70">Nom d'utilisateur</p>
+              <p class="font-medium">{{ request.user.username }}</p>
+            </div>
+            <div>
+              <p class="text-sm text-base-content/70">Email</p>
+              <p class="font-medium">{{ request.user.email }}</p>
+            </div>
+            <div>
+              <p class="text-sm text-base-content/70">Prénom</p>
+              <p class="font-medium">{{ request.user.first_name }}</p>
+            </div>
+            <div>
+              <p class="text-sm text-base-content/70">Nom</p>
+              <p class="font-medium">{{ request.user.last_name }}</p>
+            </div>
+          </div>
+
+          <div class="mt-6">
+            <h3 class="font-semibold">Actions rapides</h3>
+            <div class="mt-3 flex gap-3">
+              <a href="{% url 'profile_edit' %}" class="btn btn-primary">Modifier le profil</a>
+              <a href="#" class="btn">Voir mes cours</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 card bg-base-100 p-6 shadow">
+          <h3 class="font-semibold mb-2">Activité récente</h3>
+          <p class="text-sm text-base-content/70">Aucune activité récente — commencez un cours pour voir votre progression.</p>
+        </div>
+      </main>
+    </div>
+  </div>
+</div>
+{% endblock %}

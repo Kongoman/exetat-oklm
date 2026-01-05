@@ -1,0 +1,30 @@
+{% extends "pages/base.html" %}
+{% load static %}
+{% block title %}
+    <title>Modifier le profil</title>
+{% endblock %}
+
+{% block content %}
+<div class="min-h-screen bg-base-200 flex items-center justify-center p-6">
+  <div class="card w-full max-w-lg bg-base-100 shadow">
+    <div class="card-body">
+      <h2 class="card-title">Modifier le profil</h2>
+
+      <form method="POST" class="space-y-4">
+        {% csrf_token %}
+        {% for field in form %}
+          <div>
+            <label class="label"><span class="label-text">{{ field.label }}</span></label>
+            {{ field }}
+            {% if field.errors %}<p class="text-error text-sm mt-1">{{ field.errors|striptags }}</p>{% endif %}
+          </div>
+        {% endfor %}
+
+        <div class="form-control mt-4">
+          <button type="submit" class="btn btn-primary w-full">Enregistrer</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}
