@@ -1,10 +1,13 @@
 {% extends "pages/base.html" %}
 {% load static %}
 {% block title %}
-    <title>cours</title>
+    <title class="title">cours</title>
 {% endblock %}
 
 {% block content %}
+<style>
+
+</style>
     <div class="p-5 bg-[#FFFFFF] flex items-center justify-between shadow">
         <a href="{% url 'home' %}" class="font-bold text-[#1C76CC] text-2xl ">
             <i class="fas fa-book"></i>
@@ -14,7 +17,7 @@
             <ul class="flex items-center justify-between text-black gap-2.5">
                 <li><a href="{% url 'home' %}">home</a></li>
                 <li><a href="">about</a></li>
-                <li><a href="{% url 'cours' %}">cours</a></li>
+                <li><a href="{% url 'cours' %}" class="cours-link">cours</a></li>
                 <li><a href="">pages</a></li>
             </ul>
         </div>
@@ -44,85 +47,234 @@
 
     <div class="grid grid-cols-3 grid-rows-3 items-center justify-between w-[60%] mx-auto my-0 gap-y-6 gap-x-4">
 
-        <div class="h-100 shadow w-90 rounded-[20px] overflow-hidden ">
+        <div class="col-start-1 col-end-2 row-start-1 row-end-2  h-100 shadow-sm w-90 rounded-[20px] overflow-hidden ">
 
-            <div class=" col-start-1 col-end-2 row-start-1 row-end-2 h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
+            <div class=" h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
+                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
+            </div>
 
+            <div class="h-50 w-full p-2.5 ">
+                <div class="flex items-center gap-2.5">
+                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
+                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
+                </div>
+                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
+                <div class="flex items-center gap-2.5">
+                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
+                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
+                </div>
+
+                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
+                    <p>
+                        <i class="fas fa-star text-yellow-300"></i>
+                        5.0
+                    </p>
+                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
+                </div>
             </div>
-            <div class="h-35 w-full">
-                kongo kode
-            </div>
+            
         </div>
 
         <div class="col-start-2 col-end-3  row-start-1 row-end-2 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
-
+            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
+                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
             </div>
-            <div class="h-35 w-full">
-                kongo kode
+            <div class="h-50 w-full p-2.5 ">
+                <div class="flex items-center gap-2.5">
+                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
+                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
+                </div>
+                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
+                <div class="flex items-center gap-2.5">
+                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
+                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
+                </div>
+
+                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
+                    <p>
+                        <i class="fas fa-star text-yellow-300"></i>
+                        5.0
+                    </p>
+                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
+                </div>
             </div>
         </div>
 
         <div class="col-start-3 col-end-4 row-start-1 row-end-2 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
-
+            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
+                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
             </div>
-            <div class="h-35 w-full">
-                kongo kode
+            <div class="h-50 w-full p-2.5 ">
+                <div class="flex items-center gap-2.5">
+                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
+                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
+                </div>
+                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
+                <div class="flex items-center gap-2.5">
+                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
+                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
+                </div>
+
+                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
+                    <p>
+                        <i class="fas fa-star text-yellow-300"></i>
+                        5.0
+                    </p>
+                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
+                </div>
             </div>
         </div>
 
         <div class="col-start-1 col-end-2 row-start-2 row-end-3 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
-
+            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
+                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
             </div>
-            <div class="h-35 w-full">
-                kongo kode
+            <div class="h-50 w-full p-2.5 ">
+                <div class="flex items-center gap-2.5">
+                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
+                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
+                </div>
+                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
+                <div class="flex items-center gap-2.5">
+                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
+                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
+                </div>
+
+                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
+                    <p>
+                        <i class="fas fa-star text-yellow-300"></i>
+                        5.0
+                    </p>
+                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
+                </div>
             </div>
         </div>
 
         <div class="col-start-2 col-end-3 row-start-2 row-end-3 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
-
+            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
+                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
             </div>
-            <div class="h-35 w-full">
-                kongo kode
+            <div class="h-50 w-full p-2.5 ">
+                <div class="flex items-center gap-2.5">
+                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
+                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
+                </div>
+                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
+                <div class="flex items-center gap-2.5">
+                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
+                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
+                </div>
+
+                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
+                    <p>
+                        <i class="fas fa-star text-yellow-300"></i>
+                        5.0
+                    </p>
+                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
+                </div>
             </div>
         </div>
 
         <div class="col-start-3 col-end-4 row-start-2 row-end-3 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
-
+            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
+                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
             </div>
-            <div class="h-35 w-full">
-                kongo kode
+            <div class="h-50 w-full p-2.5 ">
+                <div class="flex items-center gap-2.5">
+                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
+                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
+                </div>
+                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
+                <div class="flex items-center gap-2.5">
+                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
+                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
+                </div>
+
+                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
+                    <p>
+                        <i class="fas fa-star text-yellow-300"></i>
+                        5.0
+                    </p>
+                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
+                </div>
             </div>
         </div>
 
         <div class="col-start-1 col-end-2 row-start-3 row-end-4 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
+            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
+                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
 
             </div>
-            <div class="h-35 w-full">
-                kongo kode
+            <div class="h-50 w-full p-2.5 ">
+                <div class="flex items-center gap-2.5">
+                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
+                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
+                </div>
+                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
+                <div class="flex items-center gap-2.5">
+                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
+                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
+                </div>
+
+                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
+                    <p>
+                        <i class="fas fa-star text-yellow-300"></i>
+                        5.0
+                    </p>
+                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
+                </div>
             </div>
         </div>
 
         <div class="col-start-2 col-end-3 row-start-3 row-end-4 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
+            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
+                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
 
             </div>
-            <div class="h-35 w-full">
-                kongo kode
+            <div class="h-50 w-full p-2.5 ">
+                <div class="flex items-center gap-2.5">
+                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
+                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
+                </div>
+                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
+                <div class="flex items-center gap-2.5">
+                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
+                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
+                </div>
+
+                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
+                    <p>
+                        <i class="fas fa-star text-yellow-300"></i>
+                        5.0
+                    </p>
+                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
+                </div>
             </div>
         </div>
 
         <div class="col-start-3 col-end-4 row-start-3 row-end-4 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
-            <div class="h-50 w-full bg-center bg-cover " style="background-image: url({% static 'images/bg.jpg' %})";>
+            <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
+                <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
 
             </div>
-            <div class="h-35 w-full">
-                kongo kode
+            <div class="h-50 w-full p-2.5 ">
+                <div class="flex items-center gap-2.5">
+                    <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
+                    <span class="text-gray-400 text-[15px]">30/12/2026</span>
+                </div>
+                <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
+                <div class="flex items-center gap-2.5">
+                    <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
+                    <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
+                </div>
+
+                <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
+                    <p>
+                        <i class="fas fa-star text-yellow-300"></i>
+                        5.0
+                    </p>
+                    <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
+                </div>
             </div>
         </div>
     </div>
