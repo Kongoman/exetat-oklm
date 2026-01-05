@@ -6,9 +6,9 @@
 
 {% block content %}
     <div class="p-5 bg-[#FFFFFF] flex items-center justify-between shadow">
-        <a href="{% url 'home' %}" class="font-bold text-[#1C76CC] text-2xl ">
+        <a href="{% url 'home' %}" class="font-bold text-[#1C76CC] text-3xl ">
             <i class="fas fa-book"></i>
-            exetat
+            exetat<span class="text-[#FAC24C]">-oklm</span>
         </a>
         <div class="flex items-center justify-between">
             <ul class="flex items-center justify-between text-black gap-2.5">
@@ -21,5 +21,21 @@
         <div class="flex items-center justify-between gap-2.5">
             <a href="{% url 'connexion' %}" class="btn bg-[#115FE7] text-white btn-lg rounded-3xl">connexion</a>
         </div>
+    </div>
+
+    <div class="hero h-140 flex items-center justify-between">
+        <div class="w-[50%] pl-36">
+            <h1 class="font-bold text-7xl mb-3.5">A New Way of <br> Digital Literacy </h1>
+            <p class="text-gray-400 text-[16px]">A solution for easy and flexible online learning. you can study <br> anywhere through this plateform</p>
+            <div class=" mt-6.5 flex items-center gap-2.5">
+                <a href="" class="btn btn-lg bg-[#3B9CF6] text-white rounded-[20px] h-12 w-40">get started</a>
+                <a href="" class="btn btn-lg bg-[#FAC24C] text-white rounded-[50%] h-12 w-12 flex items-center justify-center">
+                    <i class="fas fa-play"></i>
+                </a>
+            </div>
+        </div>
+        <div class="w-[50%] h-140 ">
+        </div>
+        
     </div>
 {% endblock %}
