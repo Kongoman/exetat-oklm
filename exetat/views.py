@@ -1,14 +1,21 @@
-from django.shortcuts import render, redirect
+from django.shortcuts import render, redirect, get_object_or_404
 from django.contrib.auth import authenticate, login, logout
 from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from .form import SignUpForm, ProfileForm
 from .models import Course
+from .models import Subject
 
 
 def cours(request):
     cours = Course.objects.all()
     return render(request, 'pages/cours.html', context={'cours' : cours})
+
+
+def course_detail(request, slug):
+    cours = get_object_or_404(Course, slug=slug)
+    return render(request, 'pages/cours_detaiils.html', {'cours': cours})
+
 
 
 def inscription(request):

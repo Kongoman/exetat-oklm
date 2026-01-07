@@ -19,7 +19,6 @@ class Option(models.Model):
 class Subject(models.Model):
 	"""A reusable subject (par exemple: Français, Mathématiques...)."""
 	name = models.CharField(max_length=150, unique=True)
-	slug = models.SlugField(max_length=160, unique=True, blank=True)
 	description = models.TextField(blank=True)
 
 	class Meta:
@@ -42,6 +41,7 @@ class Course(models.Model):
 	Examples: "Français - HP", "Mathématiques - CG".
 	"""
 	title = models.CharField(max_length=200)
+	slug = models.SlugField(max_length=220, unique=True, blank=True)
 	subject = models.ForeignKey(Subject, on_delete=models.CASCADE, related_name="courses")
 	option = models.ForeignKey(Option, on_delete=models.SET_NULL, null=True, blank=True, related_name="courses")
 	level = models.CharField(max_length=100, blank=True, help_text="Niveau ou année (ex: 1ère, 2nde, Primaire)")
