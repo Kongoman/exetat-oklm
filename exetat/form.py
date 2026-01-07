@@ -3,6 +3,7 @@ from django.contrib.auth.models import User
 from django import forms
 from django.contrib.auth.forms import UserChangeForm
 
+
 class SignUpForm(UserCreationForm):
 	email = forms.EmailField(label="", widget=forms.TextInput(attrs={'class':'input input-bordered w-full', 'placeholder':'Email Address'}))
 	first_name = forms.CharField(label="", max_length=100, widget=forms.TextInput(attrs={'class':'input input-bordered w-full', 'placeholder':'First Name'}))

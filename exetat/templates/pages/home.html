@@ -5,121 +5,243 @@
 {% endblock %}
 
 {% block content %}
-    <div class="min-h-screen">
-                <!-- navbar provided by base.html -->
+    <body class="h-[400vh]">
+        
 
-                <section class="bg-gradient-to-r from-[#0f4ead] to-[#2a66d6] text-white py-12">
-                    <div class="container mx-auto px-4 flex flex-col lg:flex-row items-center gap-8">
-                        <div class="lg:w-1/2 text-center lg:text-left">
-                            <h1 class="text-3xl md:text-5xl font-bold">A New Way of Digital Literacy</h1>
-                            <p class="mt-4 text-base md:text-lg text-white/90">A solution for easy and flexible online learning. Study anywhere through this platform.</p>
-                            <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
-                                <a href="#" class="btn btn-primary">Get started</a>
-                                <a href="#" class="btn btn-ghost text-white">Watch demo <i class="fas fa-play ml-2"></i></a>
-                            </div>
-                        </div>
-                        <div class="lg:w-1/2 flex justify-center">
-                            <img src="{% static 'images/img-2.png' %}" alt="hero" class="w-full max-w-md rounded-lg shadow-lg">
-                        </div>
-                    </div>
-                </section>
-
-                <section class="py-12">
-                    <div class="container mx-auto px-4">
-                        <h2 class="text-2xl font-bold text-center">How it works</h2>
-                        <p class="text-center text-gray-500 mt-2">Simple steps to start your learning journey</p>
-                        <div class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                            <div class="p-6 bg-white rounded-lg shadow text-center">
-                                <div class="mx-auto w-16 h-16 rounded-full bg-amber-300 flex items-center justify-center text-white">1</div>
-                                <h3 class="mt-4 font-semibold">Set Your Plan</h3>
-                                <p class="text-sm text-gray-500 mt-2">Choose the right path for your goals.</p>
-                            </div>
-                            <div class="p-6 bg-white rounded-lg shadow text-center">
-                                <div class="mx-auto w-16 h-16 rounded-full bg-[#7ED8FF] flex items-center justify-center text-white">2</div>
-                                <h3 class="mt-4 font-semibold">Learn</h3>
-                                <p class="text-sm text-gray-500 mt-2">Interactive lessons and exercises.</p>
-                            </div>
-                            <div class="p-6 bg-white rounded-lg shadow text-center">
-                                <div class="mx-auto w-16 h-16 rounded-full bg-[#858EBA] flex items-center justify-center text-white">3</div>
-                                <h3 class="mt-4 font-semibold">Practice</h3>
-                                <p class="text-sm text-gray-500 mt-2">Apply knowledge with projects.</p>
-                            </div>
-                            <div class="p-6 bg-white rounded-lg shadow text-center">
-                                <div class="mx-auto w-16 h-16 rounded-full bg-[#FABAB9] flex items-center justify-center text-white">4</div>
-                                <h3 class="mt-4 font-semibold">Grow</h3>
-                                <p class="text-sm text-gray-500 mt-2">Track progress and earn badges.</p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="py-12 bg-base-100">
-                    <div class="container mx-auto px-4">
-                        <div class="flex flex-col lg:flex-row items-center gap-8">
-                            <div class="lg:w-1/2">
-                                <img src="{% static 'images/img-1.png' %}" alt="feature" class="w-full rounded-lg shadow">
-                            </div>
-                            <div class="lg:w-1/2">
-                                <h2 class="text-3xl font-bold">Access to everything for everyone</h2>
-                                <p class="text-gray-500 mt-4">Access to everything for every one — courses, resources and community to help you learn.</p>
-                                <ul class="mt-6 space-y-3">
-                                    <li class="flex items-center gap-3"><span class="badge badge-secondary">✓</span> World class content</li>
-                                    <li class="flex items-center gap-3"><span class="badge badge-secondary">✓</span> Track your progress</li>
-                                    <li class="flex items-center gap-3"><span class="badge badge-secondary">✓</span> Community support</li>
-                                </ul>
-                                <a href="#" class="btn btn-primary mt-6">Get Started</a>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="py-12">
-                    <div class="container mx-auto px-4">
-                        <div class="flex items-center justify-between">
-                            <h2 class="text-2xl font-bold">Our Latest Courses</h2>
-                            <a href="{% url 'cours' %}" class="btn btn-sm">View More</a>
-                        </div>
-                        <div class="mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                            {% for i in "123" %}
-                            <div class="bg-white rounded-lg shadow overflow-hidden">
-                                <div class="h-44 bg-center bg-cover" style="background-image: url({% static 'images/bg.jpg' %})"></div>
-                                <div class="p-4">
-                                    <h3 class="font-semibold">Chapitre d'exemple</h3>
-                                    <p class="text-sm text-gray-500 mt-2">Description courte du cours.</p>
-                                    <div class="mt-4 flex items-center justify-between">
-                                        <span class="text-yellow-400"><i class="fas fa-star"></i> 5.0</span>
-                                        <a href="#" class="text-blue-500 hover:underline">Commencer</a>
-                                    </div>
-                                </div>
-                            </div>
-                            {% endfor %}
-                        </div>
-                    </div>
-                </section>
-
-                <section class="py-12 bg-base-200">
-                    <div class="container mx-auto px-4 text-center">
-                        <h2 class="text-2xl font-bold">What students say</h2>
-                        <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
-                            <div class="p-6 bg-white rounded-lg shadow">"Great platform" — Student A</div>
-                            <div class="p-6 bg-white rounded-lg shadow">"Learned a lot" — Student B</div>
-                            <div class="p-6 bg-white rounded-lg shadow">"Highly recommend" — Student C</div>
-                        </div>
-                    </div>
-                </section>
-
-                <footer class="py-6 bg-blue-600 text-white">
-                    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
-                        <a href="{% url 'home' %}" class="text-2xl font-bold">
-                            <i class="fas fa-book"></i>
-                            exetat
-                        </a>
-                        <p class="mt-3 md:mt-0">© {{ now.year }} kongokode</p>
-                        <div class="hidden md:flex gap-4">
-                            <a href="#">Privacy</a>
-                            <a href="#">Terms</a>
-                        </div>
-                    </div>
-                </footer>
+    <div class="hero h-140 flex items-center justify-between">
+        <div class="w-[50%] pl-36">
+            <h1 class="font-bold text-7xl mb-3.5">A New Way of <br> Digital Literacy </h1>
+            <p class="text-gray-400 text-[16px]">A solution for easy and flexible online learning. you can study <br> anywhere through this plateform</p>
+            <div class=" mt-6.5 flex items-center gap-2.5">
+                <a href="" class="btn btn-lg bg-[#3B9CF6] text-white rounded-[20px] h-12 w-40">get started</a>
+                <a href="" class="btn btn-lg bg-[#FAC24C] text-white rounded-[50%] h-12 w-12 flex items-center justify-center">
+                    <i class="fas fa-play"></i>
+                </a>
             </div>
+        </div>
+        <div class="w-[50%] h-140 ">
+        </div>
+
+        
+        
+    </div>
+
+
+    <div class="mt-20 mb-30">
+        <div class="h-20 w-[85%] text-center flex items-center my-0 mx-auto ">
+            <h1 class="text-3xl font-bold ">How is work</h1>
+        </div>
+        <div class="flex items-center justify-between w-[85%] h-100 my-0 mx-auto ">
+            <div class="rounded-[10px] h-80 w-90 shadow border border-gray-200/80 flex items-center justify-center flex-col hover:bg-pink-200/10 hover:scale-y-110 hover:scale-x-105 hover:transition hover:duration-5 cursor-pointer hover:shadow-md">
+                <span class="h-20 w-20 rounded-[50%] bg-amber-300 text-white flex justify-center items-center">
+                    <i class="fas fa-book-open text-2xl"></i>
+                </span>
+                <h1 class="text-gray-600 font-bold text-2xl my-2.5">Set Your Plan</h1>
+                <p class="text-gray-400 text-center">Lorem, ipsum dolor sit amet 
+                    consectetur adipisicing elit. 
+                    Lorem, ipsum dolor sit amet 
+                    consectetur adipisicing elit. 
+                </p>
+            </div>
+            <div class="rounded-[10px] h-80 w-90 shadow border border-gray-200/80 flex items-center justify-center flex-col hover:bg-pink-200/10 hover:scale-y-110 hover:scale-x-105 hover:transition hover:duration-5 cursor-pointer hover:shadow-md">
+                <span class="h-20 w-20 rounded-[50%] bg-[#7ED8FF] text-white flex justify-center items-center">
+                    <i class="fas fa-book-open text-2xl"></i>
+                </span>
+                <h1 class="text-gray-600 font-bold text-2xl my-2.5">Set Your Plan</h1>
+                <p class="text-gray-400 text-center">Lorem, ipsum dolor sit amet 
+                    consectetur adipisicing elit.
+                    Lorem, ipsum dolor sit amet 
+                    consectetur adipisicing elit.  
+                </p>
+            </div>
+            <div class="rounded-[10px] h-80 w-90 shadow border border-gray-200/80 flex items-center justify-center flex-col hover:bg-pink-200/10 hover:scale-y-110 hover:scale-x-105 hover:transition hover:duration-5 cursor-pointer hover:shadow-md">
+                <span class="h-20 w-20 rounded-[50%] bg-[#858EBA] text-white flex justify-center items-center">
+                    <i class="fas fa-book-open text-2xl"></i>
+                </span>
+                <h1 class="text-gray-600 font-bold text-2xl my-2.5">Set Your Plan</h1>
+                <p class="text-gray-400 text-center">Lorem, ipsum dolor sit amet 
+                    consectetur adipisicing elit.
+                    Lorem, ipsum dolor sit amet 
+                    consectetur adipisicing elit.  
+                </p>
+            </div>
+            <div class="rounded-[10px] h-80 w-90 shadow border border-gray-200/80 flex items-center justify-center flex-col hover:bg-pink-200/10 hover:scale-y-110 hover:scale-x-105 hover:transition hover:duration-5 cursor-pointer hover:shadow-md">
+                <span class="h-20 w-20 rounded-[50%] bg-[#FABAB9] text-white flex justify-center items-center">
+                    <i class="fas fa-book-open text-2xl"></i>
+                </span>
+                <h1 class="text-gray-600 font-bold text-2xl my-2.5">Set Your Plan</h1>
+                <p class="text-gray-400 text-center">Lorem, ipsum dolor sit amet 
+                    consectetur adipisicing elit.
+                    Lorem, ipsum dolor sit amet 
+                    consectetur adipisicing elit.  
+                </p>
+            </div>
+            
+        </div>
+    </div>
+
+    <div class="flex justify-between items-center w-[85%] h-120 my-30 mx-auto ">
+        <div class="w-[50%] h-120  bg-amber-600 rounded-[10px]"></div>
+        <div class="w-[50%] h-120 pl-8">
+            <h1 class="text-6xl font-bold">Access to everything <br> for every one</h1>
+            <p class="text-[16px] font-bold text-gray-400 mt-5">Access to everything for every one kongo kode Access to everything <br> for every one kongo kode</p>
+            <div class="flex items-center gap-5">
+
+                <div class="mt-6.5 flex items-center flex-col gap-2.5">
+
+                   <p class="flex items-center gap-2.5">
+                        <span class="h-5.5 w-5.5 rounded-[50%] text-white bg-amber-500 flex justify-center items-center ">
+                            <i class="fas fa-check text-[14px]"></i>
+                        </span>
+                        World class
+                    </p>
+
+                    <p class="flex items-center gap-3.5">
+                        <span class="h-5.5 w-5.5 rounded-[50%] text-white bg-amber-500 flex justify-center items-center ">
+                            <i class="fas fa-check text-[14px]"></i>
+                        </span>
+                        World class
+                    </p>
+                </div>
+
+                <div class="mt-6.5 flex items-center flex-col gap-3.5">
+                    <p class="flex items-center gap-2.5">
+                        <span class="h-5.5 w-5.5 rounded-[50%] text-white bg-amber-500 flex justify-center items-center ">
+                            <i class="fas fa-check text-[14px]"></i>
+                        </span>
+                        World class
+                    </p>
+                    <p class="flex items-center gap-2.5">
+                        <span class="h-5.5 w-5.5 rounded-[50%] text-white bg-amber-500 flex justify-center items-center ">
+                            <i class="fas fa-check text-[14px]"></i>
+                        </span>
+                        World class
+                    </p>
+                    
+                </div>
+
+
+            </div>
+            <button class="btn bg-blue-600 text-white mt-10 btn-lg h-13 rounded-[10px] w-50">Get Started</button>
+
+        </div>
+    </div>
+
+    <div class="h-170 w-[85%] my-0 mx-auto">
+        <div class="h-30">
+            <h1 class="text-3xl font-bold ">Our Latest Cours</h1>
+            <div class="flex justify-center flex-row gap-x-302 items-center">
+                <p class=" text-gray-400 text-[15px]">Choose from 500+ online video courses new <span> <br> additions published every month</span></p>
+                <a href="" class="btn btn-sm rounded-2xl bg-blue-600 text-white">View More</a>
+            </div>
+        </div>
+        <div class="flex justify-between items-center h-100">
+
+            <div class="col-start-3 col-end-4 row-start-3 row-end-4 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
+                <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
+                    <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
+
+                </div>
+                <div class="h-50 w-full p-2.5 ">
+                    <div class="flex items-center gap-2.5">
+                        <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
+                        <span class="text-gray-400 text-[15px]">30/12/2026</span>
+                    </div>
+                    <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
+                    <div class="flex items-center gap-2.5">
+                        <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
+                        <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
+                    </div>
+
+                    <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
+                        <p>
+                            <i class="fas fa-star text-yellow-300"></i>
+                            5.0
+                        </p>
+                        <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-start-3 col-end-4 row-start-3 row-end-4 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
+                <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
+                    <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
+
+                </div>
+                <div class="h-50 w-full p-2.5 ">
+                    <div class="flex items-center gap-2.5">
+                        <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
+                        <span class="text-gray-400 text-[15px]">30/12/2026</span>
+                    </div>
+                    <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
+                    <div class="flex items-center gap-2.5">
+                        <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
+                        <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
+                    </div>
+
+                    <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
+                        <p>
+                            <i class="fas fa-star text-yellow-300"></i>
+                            5.0
+                        </p>
+                        <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-start-3 col-end-4 row-start-3 row-end-4 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
+                <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
+                    <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
+
+                </div>
+                <div class="h-50 w-full p-2.5 ">
+                    <div class="flex items-center gap-2.5">
+                        <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
+                        <span class="text-gray-400 text-[15px]">30/12/2026</span>
+                    </div>
+                    <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
+                    <div class="flex items-center gap-2.5">
+                        <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
+                        <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
+                    </div>
+
+                    <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
+                        <p>
+                            <i class="fas fa-star text-yellow-300"></i>
+                            5.0
+                        </p>
+                        <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-start-3 col-end-4 row-start-3 row-end-4 h-100 shadow w-90 rounded-[20px] overflow-hidden ">
+                <div class="h-50 w-full bg-center bg-cover relative" style="background-image: url({% static 'images/bg.jpg' %})";>
+                    <h1 class="btn btn-sm bg-amber-400 font-bold text-white text-[16px] shadow-none absolute top-0 right-0 m-2.5 outline-0 border-0 rounded-[20px]">hp</h1>
+
+                </div>
+                <div class="h-50 w-full p-2.5 ">
+                    <div class="flex items-center gap-2.5">
+                        <h1 class="text-gray-700 text-[18px] font-bold">histoire .</h1>
+                        <span class="text-gray-400 text-[15px]">30/12/2026</span>
+                    </div>
+                    <h1 class="font-bold text-gray-500 text-[17px] mt-2.5 mb-1.5">chap 1 : les sources de l'histoire ( ou les materiaux historiques ) </h1>
+                    <div class="flex items-center gap-2.5">
+                        <i class="fas fa-play-circle text-gray-600 text-[15px]"></i>
+                        <p class=" text-gray-500 text-[15px]">5 h 20 m</p>
+                    </div>
+
+                    <div class=" border-t border-gray-200 my-3 py-2 flex items-center justify-between">
+                        <p>
+                            <i class="fas fa-star text-yellow-300"></i>
+                            5.0
+                        </p>
+                        <p class=" text-blue-300 hover:underline cursor-pointer hover:text-blue-600">commencer</p>
+                    </div>
+                </div>
+            </div>
+
+
+
+            
+        </div>
+    </div>
+    </body>
 {% endblock %}
