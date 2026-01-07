@@ -3,10 +3,12 @@ from django.contrib.auth import authenticate, login, logout
 from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from .form import SignUpForm, ProfileForm
+from .models import Course
 
 
 def cours(request):
-    return render(request, 'pages/cours.html')
+    cours = Course.objects.all()
+    return render(request, 'pages/cours.html', context={'cours' : cours})
 
 
 def inscription(request):

@@ -2125,6 +2125,9 @@
   .h-\[400vh\] {
     height: 400vh;
   }
+  .h-full {
+    height: 100%;
+  }
   .min-h-screen {
     min-height: 100vh;
   }
