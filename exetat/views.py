@@ -14,7 +14,7 @@ def cours(request):
 
 def course_detail(request, slug):
     cours = get_object_or_404(Course, slug=slug)
-    return render(request, 'pages/cours_detaiils.html', {'cours': cours})
+    return render(request, 'pages/cours_details.html', {'cours': cours})
 
 
 

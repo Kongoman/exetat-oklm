@@ -19,6 +19,7 @@ class Option(models.Model):
 class Subject(models.Model):
 	"""A reusable subject (par exemple: Français, Mathématiques...)."""
 	name = models.CharField(max_length=150, unique=True)
+	slug = models.SlugField(max_length=160, unique=True, blank=True)
 	description = models.TextField(blank=True)
 
 	class Meta:
